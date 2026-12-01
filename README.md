@@ -11,6 +11,7 @@ Sektöre göre haftalık animasyonlu website taslakları araştırma arşivi.
 | 2026-11-22 | Pazar | Haftanın En Yıldızlı Website Konseptleri | [haftalik-en-iyi/2026-11-22.md](haftalik-en-iyi/2026-11-22.md) |
 | 2026-11-23 | Pazartesi | Diyetisyen ve Güzellik Merkezleri | [diyetisyen-guzellik/2026-11-23.md](diyetisyen-guzellik/2026-11-23.md) |
 | 2026-11-30 | Pazartesi | Diyetisyen ve Güzellik Merkezleri | [diyetisyen-guzellik/2026-11-30.md](diyetisyen-guzellik/2026-11-30.md) |
+| 2026-12-01 | Salı | Mimarlık ve İç Mimarlık Ofisleri | [mimarlik-ic-mimarlik/2026-12-01.md](mimarlik-ic-mimarlik/2026-12-01.md) |
 
 ## Klasörler
 - `diyetisyen-guzellik/` — Pazartesi
