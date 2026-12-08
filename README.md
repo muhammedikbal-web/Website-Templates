@@ -5,12 +5,12 @@ Sektöre göre haftalık animasyonlu website taslakları araştırma arşivi.
 ## Son Araştırmalar
 | Tarih | Gün | Sektör | Dosya |
 |-------|-----|--------|-------|
-| 2026-12-02 | Çarşamba | İnşaat Firmaları | [insaat/2026-12-02.md](insaat/2026-12-02.md) |
 | 2026-12-03 | Perşembe | Gayrimenkul Ofisleri | [gayrimenkul/2026-12-03.md](gayrimenkul/2026-12-03.md) |
 | 2026-12-04 | Cuma | Psikolog ve Danışmanlık Ofisleri | [psikolog-danismanlik/2026-12-04.md](psikolog-danismanlik/2026-12-04.md) |
 | 2026-12-05 | Cumartesi | Avukat ve Hukuk Ofisleri | [avukat-hukuk/2026-12-05.md](avukat-hukuk/2026-12-05.md) |
 | 2026-12-06 | Pazar | Haftanın En Yıldızlı Website Konseptleri | [haftalik-en-iyi/2026-12-06.md](haftalik-en-iyi/2026-12-06.md) |
 | 2026-12-07 | Pazartesi | Diyetisyen ve Güzellik Merkezleri | [diyetisyen-guzellik/2026-12-07.md](diyetisyen-guzellik/2026-12-07.md) |
+| 2026-12-08 | Salı | Mimarlık ve İç Mimarlık Ofisleri | [mimarlik-ic-mimarlik/2026-12-08.md](mimarlik-ic-mimarlik/2026-12-08.md) |
 
 ## Klasörler
 - `diyetisyen-guzellik/` — Pazartesi
